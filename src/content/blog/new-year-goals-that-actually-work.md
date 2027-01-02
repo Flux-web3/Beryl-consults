@@ -77,7 +77,7 @@ Please reach out. Your feedback encourages me and the team, and helps us improve
 
 **++DOWNLOAD YOUR FREE 2027 VISION AND EXECUTION PLANNER BELOW.++**
 
-[\[Click: Vision Planner PDF download link\]](public/blog/Beryl_Consults_2027_Vision_and_Execution_Planner_READY_TO_SHARE.pdf)
+[\[Click: Vision Planner PDF download link\]](https://berylconsults.wordpress.com/wp-content/uploads/2027/01/beryl_consults_2027_vision_and_execution_planner_ready_to_share.pdf)
 
 Email: [berylconsultng@gmail.com](mailto:berylconsultng@gmail.com)  
 Website: [www.beryl-consults.com](http://www.beryl-consults.com)
@@ -93,3 +93,5 @@ Cheers to a beautiful, purposeful and productive 2027.
 [**Dr Beryl Ehondor**](https://github.com/Flux-web3/Beryl-consults/blob/main/public/blog/Beryl_Consults_2027_Vision_and_Execution_Planner_READY_TO_SHARE.pdf)
 
 *Dream. Define. Plan. Execute. Review.*
+
+[https://berylconsults.wordpress.com/wp-content/uploads/2027/01/beryl\_consults\_2027\_vision\_and\_execution\_planner\_ready\_to\_share.pdf](https://berylconsults.wordpress.com/wp-content/uploads/2027/01/beryl_consults_2027_vision_and_execution_planner_ready_to_share.pdf)
